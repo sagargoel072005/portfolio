@@ -127,7 +127,7 @@ export default function About() {
 
           <motion.a
             variants={fadeUp}
-            href="/resume.pdf"
+            href="/sagar_goel_resume.pdf"
             target="_blank"
             rel="noreferrer"
             style={{ color: "#ffffff" }}

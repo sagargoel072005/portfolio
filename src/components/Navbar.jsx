@@ -49,7 +49,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="/resume.pdf"
+            href="/sagar_goel_resume.pdf"
             target="_blank"
             rel="noreferrer"
             className="bg-white/[0.06] border border-border text-textPrimary text-xs font-medium px-4 py-2 rounded-lg hover:border-violet/60 hover:text-violet transition-colors duration-200"

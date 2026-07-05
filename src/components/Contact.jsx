@@ -57,6 +57,7 @@ export default function Contact() {
         },
         { publicKey: EMAILJS_PUBLIC_KEY }
       );
+      
       setStatus("sent");
       setForm({ name: "", email: "", message: "" });
       setTimeout(() => setStatus("idle"), 4000);
