@@ -86,7 +86,7 @@ export default function Achievements() {
             variants={fadeUp}
             className="bg-white/[0.025] border border-border rounded-2xl p-5 sm:p-6 text-center hover:border-borderHover hover:-translate-y-1 transition-all duration-200"
           >
-            <Counter to={250} suffix="+" />
+            <Counter to={330} suffix="+" />
             <p className="text-textSecondary text-xs sm:text-sm mt-3">
               Data Structures &amp; Algorithms problems solved on LeetCode
             </p>
@@ -109,7 +109,7 @@ export default function Achievements() {
           >
             <SiLeetcode className="text-violet text-lg sm:text-xl mt-1 shrink-0" />
             <p className="text-textSecondary text-xs sm:text-sm leading-relaxed">
-              Solved 250+ DSA problems on LeetCode, strengthening
+              Solved 330+ DSA problems on LeetCode, strengthening
               problem-solving and coding efficiency.
             </p>
           </motion.div>
@@ -119,8 +119,7 @@ export default function Achievements() {
           >
             <FiAward className="text-violet text-lg sm:text-xl mt-1 shrink-0" />
             <p className="text-textSecondary text-xs sm:text-sm leading-relaxed">
-              Certified JavaScript Developer — advanced JavaScript
-              certification from NamasteDev.com.
+              Certified Full-Stack MERN Developer with practical experience in React, Node.js, Express, and MongoDB through NamasteDev
             </p>
           </motion.div>
         </div>

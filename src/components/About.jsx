@@ -37,7 +37,7 @@ export default function About() {
         viewport={{ once: false, amount: 0.25, margin: "-80px" }}
         className="relative max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 sm:gap-10 md:gap-16"
       >
-        {/* portrait with glow */}
+     
         <motion.div
           variants={{
             hidden: { opacity: 0, x: -40, filter: "blur(8px)" },
@@ -55,7 +55,7 @@ export default function About() {
 
           <img
             src="/portrait-placeholder-2.png"
-            alt="Pratham Shukla"
+            alt="sagar goel"
             className="relative z-10 w-[200px] sm:w-[240px] md:w-[340px] lg:w-[380px] h-auto object-contain rounded-2xl drop-shadow-[0_0_60px_rgba(127,119,221,0.35)]"
             onError={(e) => (e.currentTarget.style.display = "none")}
           />
@@ -63,20 +63,15 @@ export default function About() {
 
         {/* content */}
         <div className="text-center md:text-left flex-1">
-          <motion.p
-            variants={fadeUp}
-            className="text-violet text-xs sm:text-sm font-medium tracking-widest uppercase mb-3 sm:mb-4"
-          >
-            About me
-          </motion.p>
-
           <motion.h2
             variants={fadeUp}
             className="font-display font-bold text-2xl sm:text-3xl md:text-5xl leading-tight mb-5 sm:mb-6"
           >
-            <span className="text-violet">Curiosity</span>
+            <span className="text-violet">Building</span>
             <br />
-            <span style={{ color: "#ffffff" }}>is my operating system</span>
+            <span style={{ color: "#ffffff" }}>
+              Learning & Improving Every Day
+            </span>
           </motion.h2>
 
           <motion.p
@@ -84,30 +79,50 @@ export default function About() {
             style={{ color: "#ffffff" }}
             className="text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl mx-auto md:mx-0 mb-8 sm:mb-10"
           >
-            I'm a{" "}
+            I'm{" "}
             <span className="text-violet font-semibold">
-              B.Tech Information Technology
+              Sagar Goel
+            </span>
+            , a B.Tech student in{" "}
+            <span className="text-violet font-semibold">
+              Computer Science & Information Technology
             </span>{" "}
-            student at Ajay Kumar Garg Engineering College, Ghaziabad (SGPA
-            8.86), currently working as a{" "}
+            at Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad with a strong
+            passion for software development and emerging technologies.
+
+            <br />
+            <br />
+
+            I completed a{" "}
             <span className="text-violet font-semibold">
-              Software Developer Intern at Mobulous Technologies
+              Software Engineering Internship at Tech Mahindra
             </span>
-            . I build full-stack MERN products end to end — from database
-            schema to deployed UI — and I've been increasingly focused on{" "}
+            ,Collaborated with cross-functional teams to design and develop  
+            {"  "}
             <span className="text-violet font-semibold">
-              weaving generative AI into real, usable features
+              reusable UI components
             </span>
-            . I learn best by shipping, breaking things, and fixing them in
-            production.
-      
-              I have also completed Internship at {" "}
-              <span className="text-violet font-semibold">
-              TechMahindra
+           {" "} using modern frontend frameworks, enhancing code reusability and project consistency.
+            <br />
+            <br />
+
+            I've built projects involving{" "}
+            <span className="text-violet font-semibold">
+              real-time communication, AI-powered applications, cloud deployment,
+              video streaming, and scalable web systems
             </span>
-            {" "}as a{" "} <span className="text-violet font-semibold">
-              FrontEnd Developer Intern
-            </span>
+            . Recently, I've been exploring{" "}
+            <span className="text-violet font-semibold">
+              Generative AI, LLMs, RAG systems, and vector databases
+            </span>{" "}
+            to create practical solutions that solve real-world problems.
+
+            <br />
+            <br />
+
+            I believe the best way to learn is by building. Every project teaches
+            something new—whether it's writing cleaner code, improving performance, or
+            delivering better user experiences.
           </motion.p>
 
           <motion.a

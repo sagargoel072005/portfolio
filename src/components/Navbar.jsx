@@ -31,7 +31,7 @@ export default function Navbar() {
           <span className="font-mono font-bold text-lg tracking-tight">
             <span className="text-textSecondary">&lt;</span>
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#6366f1] to-[#8b5cf6]">
-              PS
+              SG
             </span>
             <span className="text-textSecondary"> /&gt;</span>
           </span>

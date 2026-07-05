@@ -5,9 +5,9 @@ import { FiLinkedin, FiGithub, FiCode, FiArrowDown } from "react-icons/fi";
 import { SiLeetcode } from "react-icons/si";
 
 const socials = [
-  { icon: FiLinkedin, href: "https://www.linkedin.com/in/pratham-shukla-35b65a330/" },
-  { icon: FiGithub, href: "https://github.com/PrathamShukla04" },
-  { icon: SiLeetcode, href: "https://leetcode.com/u/PrathamShukla04/" },
+  { icon: FiLinkedin, href: "https://www.linkedin.com/in/sagar-goel07/" },
+  { icon: FiGithub, href: "https://github.com/sagargoel072005" },
+  { icon: SiLeetcode, href: "https://leetcode.com/u/Sagargoel07/" },
 ];
 
 const words = [
@@ -15,9 +15,8 @@ const words = [
   "MERN Stack Developer",
   "Full-Stack Engineer",
   "React.js · Node.js · MongoDB",
-  "Next.js Developer",
-  "JavaScript · TypeScript",
-  "Java Developer",
+  "JavaScript",
+  "C++ Developer",
 ];
 
 // same fade variants as About.jsx, so the effect matches exactly
@@ -61,7 +60,7 @@ const container = {
 function TypewriterTag() {
   const [wordIndex, setWordIndex] = useState(0);
   const [text, setText] = useState("");
-  const [phase, setPhase] = useState("typing"); // typing | pausing | deleting
+  const [phase, setPhase] = useState("typing");
 
   useEffect(() => {
     const current = words[wordIndex];
@@ -147,7 +146,6 @@ function StarField() {
 function BioFacts() {
   const facts = [
     "Building AI-powered, production-ready MERN applications",
-    "Software Developer Intern at Mobulous Technologies",
     "Ex-Frontend Intern at TechMahindra",
   ];
 
@@ -171,7 +169,7 @@ export default function Hero() {
   const sectionRef = useRef(null);
 
   useEffect(() => {
-    // subtle mouse-parallax on portrait glow (kept as-is, purely cosmetic)
+
     const handleMouseMove = (e) => {
       const { innerWidth, innerHeight } = window;
       const x = (e.clientX / innerWidth - 0.5) * 2;
@@ -245,7 +243,7 @@ export default function Hero() {
             <div className="absolute w-[160px] h-[160px] sm:w-[240px] sm:h-[240px] rounded-full bg-violet blur-[70px] sm:blur-[85px] opacity-25 left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 pointer-events-none" />
             <img
               src="/portrait-placeholder.png"
-              alt="Pratham Shukla"
+              alt="sagar goel"
               className="relative w-[140px] sm:w-[200px] h-auto object-contain drop-shadow-[0_0_50px_rgba(127,119,221,0.35)]"
               onError={(e) => (e.currentTarget.style.display = "none")}
             />
@@ -267,8 +265,8 @@ export default function Hero() {
             variants={fadeLeft}
             className="font-display font-bold text-textPrimary leading-[1.05] text-4xl sm:text-5xl md:text-6xl lg:text-7xl"
           >
-            <div>Pratham</div>
-            <div>Shukla</div>
+            <div>Sagar</div>
+            <div>Goel</div>
           </motion.h1>
 
           {/* CTA */}
@@ -282,8 +280,7 @@ export default function Hero() {
 
           {/* socials — desktop: vertical, mobile/tablet: horizontal row */}
           <motion.div
-            variants={fadeUp}
-            className="flex lg:flex-col justify-center lg:justify-start gap-6 lg:gap-7 mt-5 sm:mt-8 lg:mt-14"
+            variants={fadeUp}className="flex justify-center lg:justify-start gap-6 sm:gap-7 mt-5 sm:mt-8 lg:mt-14 lg:pl-8"
           >
             {socials.map(({ icon: Icon, href }, i) => (
               <a

@@ -11,12 +11,12 @@ export default function Footer() {
     <footer className="relative border-t border-border py-8 px-6">
       <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-textTertiary text-xs text-center sm:text-left">
-          © {new Date().getFullYear()} <span className="text-textSecondary">Pratham Shukla</span>. All rights reserved.
+          © {new Date().getFullYear()} <span className="text-textSecondary">Sagar Goel</span>. All rights reserved.
         </p>
 
         <div className="flex items-center gap-5">
           <a
-            href="https://www.linkedin.com/in/pratham-shukla-35b65a330/"
+            href="https://www.linkedin.com/in/sagar-goel07/"
             target="_blank"
             rel="noreferrer"
             className="text-textTertiary hover:text-violet text-sm transition-colors duration-200"
@@ -24,7 +24,7 @@ export default function Footer() {
             <FiLinkedin />
           </a>
           <a
-            href="https://github.com/PrathamShukla04"
+            href="https://github.com/sagargoel072005"
             target="_blank"
             rel="noreferrer"
             className="text-textTertiary hover:text-violet text-sm transition-colors duration-200"
@@ -32,7 +32,7 @@ export default function Footer() {
             <FiGithub />
           </a>
           <a
-            href="https://leetcode.com/u/PrathamShukla04/"
+            href="https://leetcode.com/u/Sagargoel07/"
             target="_blank"
             rel="noreferrer"
             className="text-textTertiary hover:text-violet text-sm transition-colors duration-200"

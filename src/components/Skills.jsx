@@ -3,23 +3,88 @@ import { motion } from "framer-motion";
 const skillGroups = [
   {
     label: "Languages",
-    items: ["JavaScript (ES6+)", "TypeScript", "Python", "Java", "C", "C++", "HTML5", "CSS3"],
+    items: [
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "Python",
+      "Java",
+      "C++",
+      "HTML5",
+      "CSS3",
+    ],
   },
   {
     label: "Frontend",
-    items: ["React.js", "Next.js", "Redux Toolkit", "Tailwind CSS", "Framer Motion", "Socket.io (Client)"],
+    items: [
+      "React.js",
+      "Next.js",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Vite",
+      "Socket.io",
+      "Responsive Design",
+    ],
   },
   {
-    label: "Backend & DB",
-    items: ["Node.js", "Express.js", "RESTful APIs", "JWT Authentication", "MongoDB", "Mongoose", "Firebase"],
+    label: "Backend",
+    items: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT Authentication",
+      "OAuth",
+      "Mongoose",
+      "WebSockets",
+      "Server-Sent Events (SSE)",
+    ],
+  },
+  {
+    label: "Databases",
+    items: [
+      "MongoDB",
+      "Redis",
+      "Qdrant Vector DB",
+      "Database Design",
+      "Aggregation Pipeline",
+    ],
   },
   {
     label: "Cloud & DevOps",
-    items: ["AWS EC2", "AWS S3", "Nginx", "PM2", "Git & GitHub", "Postman", "VS Code"],
+    items: [
+      "AWS EC2",
+      "Nginx",
+      "PM2",
+      "Git",
+      "GitHub",
+      "Linux",
+      "Postman",
+      "Cloudflare",
+    ],
   },
   {
-    label: "AI & ML",
-    items: ["Generative AI", "Prompt Engineering", "LLM Integration", "PyTorch", "scikit-learn", "OpenCV"],
+    label: "AI & LLMs",
+    items: [
+      "Google Gemini API",
+      "Generative AI",
+      "Prompt Engineering",
+      "RAG",
+      "Embeddings",
+      "Vector Search",
+      "LangChain",
+      "LLM Integration",
+    ],
+  },
+  {
+    label: "Tools & Platforms",
+    items: [
+      "VS Code",
+      "BullMQ",
+      "Google Cloud",
+      "Firebase",
+      "Netlify",
+      "Vercel",
+    ],
   },
 ];
 
@@ -103,7 +168,7 @@ export default function Skills() {
         </motion.h2>
         <motion.p
           variants={fadeUp}
-          className="text-textSecondary text-sm sm:text-base text-center max-w-xl mx-auto mb-10 sm:mb-16"
+         className="!text-white text-sm sm:text-base text-center max-w-xl mx-auto mb-10 sm:mb-16"
         >
           The stack I reach for when turning an idea into a shipped product.
         </motion.p>
@@ -116,10 +181,10 @@ export default function Skills() {
                   0{i + 1}
                 </span>
                 <span className="h-px flex-1 max-w-[24px] bg-violet/40" />
-                <h3 className="text-textPrimary font-semibold text-sm sm:text-base tracking-wide">
+                <h3  style={{ color: "#ffffff" }} className="text-white font-semibold text-sm sm:text-base tracking-wide">
                   {group.label}
                 </h3>
-                <span className="h-px flex-1 bg-border" />
+                <span className="h-px flex-1 bg-gray-700" />
               </div>
               <motion.div
                 variants={pillContainer}

@@ -1,12 +1,16 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
+import emailjs from "@emailjs/browser";
 import { FiCopy, FiCheck, FiLinkedin, FiGithub, FiPhone, FiSend } from "react-icons/fi";
 import { SiLeetcode } from "react-icons/si";
 
-const EMAIL = "shuklapratham28@gmail.com";
-const PHONE = "+91-8187930650";
+const EMAIL = "sagargoel163@gmail.com";
+const PHONE = "+91-7060934484";
 
-// same fade variants as About.jsx / Hero.jsx / Projects.jsx / Skills.jsx / Achievements.jsx
+const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
 const fadeUp = {
   hidden: { opacity: 0, y: 24, filter: "blur(6px)" },
   show: {
@@ -43,16 +47,21 @@ export default function Contact() {
     e.preventDefault();
     setStatus("sending");
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
-      if (!res.ok) throw new Error("Request failed");
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        {
+          name: form.name,
+          email: form.email,
+          message: form.message,
+        },
+        { publicKey: EMAILJS_PUBLIC_KEY }
+      );
       setStatus("sent");
       setForm({ name: "", email: "", message: "" });
       setTimeout(() => setStatus("idle"), 4000);
-    } catch {
+    } catch (err) {
+      console.error("EmailJS error:", err);
       setStatus("error");
       setTimeout(() => setStatus("idle"), 4000);
     }
@@ -183,9 +192,9 @@ export default function Contact() {
 
           <div className="flex justify-center gap-6 mt-8 pt-6 border-t border-border">
             {[
-              { href: "https://www.linkedin.com/in/pratham-shukla-35b65a330/", icon: <FiLinkedin /> },
-              { href: "https://github.com/PrathamShukla04", icon: <FiGithub /> },
-              { href: "https://leetcode.com/u/PrathamShukla04/", icon: <SiLeetcode /> },
+              { href: "https://www.linkedin.com/in/sagar-goel07/", icon: <FiLinkedin /> },
+              { href: "https://github.com/sagargoel072005", icon: <FiGithub /> },
+              { href: "https://leetcode.com/u/Sagargoel07/", icon: <SiLeetcode /> },
             ].map(({ href, icon }) => (
               <motion.a
                 key={href}

@@ -48,7 +48,7 @@ export default function Preloader({ onFinish }) {
                   color: "transparent",
                 }}
               >
-                PS
+                SG
               </motion.span>
               <span className="text-textSecondary"> /&gt;</span>
             </motion.div>

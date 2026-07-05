@@ -2,13 +2,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 const experience = [
-  {
-    title: "Software Developer Intern",
-    org: "Mobulous Technologies Pvt. Ltd.",
-    date: "May 2026 — Present",
-    description:
-      "Reduced post-release defect rate by 10% by designing and executing a regression test suite across 10 modules. Cut reported UI bugs post-deployment through cross-browser and cross-device validation, and accelerated bug-fix turnaround time by 8% via close collaboration with senior engineers.",
-  },
+
   {
     title: "Frontend Web Developer Intern",
     org: "Tech Mahindra",
@@ -20,23 +14,23 @@ const experience = [
 
 const education = [
   {
-    title: "B.Tech, Information Technology",
+    title: "B.Tech,Computer Science & Information Technology",
     org: "Ajay Kumar Garg Engineering College",
     date: "2023 — 2027",
     description:
-      "SGPA: 8.86. Coursework spanning data structures, DBMS, computer networks, and software engineering, alongside self-driven full-stack and AI projects. Contributed to deep learning crowd-counting research with the Edge Vision Analytics Research Group.",
+      "SGPA: 8.91 Coursework spanning data structures, DBMS, computer networks, and software engineering, alongside self-driven full-stack and AI projects",
   },
   {
     title: "Class XII, CBSE",
-    org: "Jagran Public School, Kannauj",
+    org: "Dehradun Public School, Muzaffarnagar",
     date: "2023",
-    description: "Scored 89% in senior secondary examinations.",
+    description: "Scored 92.8% in senior secondary examinations.",
   },
   {
     title: "Class X, CBSE",
-    org: "Jagran Public School, Kannauj",
+    org: "Dehradun Public School, Muzaffarnagar",
     date: "2021",
-    description: "Scored 93.4% in secondary examinations.",
+    description: "Scored 95.8% in secondary examinations.",
   },
 ];
 

@@ -26,71 +26,30 @@ const projects = [
   {
     number: "01",
     tag: "Web",
-    title: "DevBridge",
+    title: "Connectra",
     description:
       "A full-stack developer networking platform deployed on AWS EC2, serving 23 registered users, with a real-time social feed and live chat via Socket.io. Includes JWT-authenticated REST APIs with role-based access control and a premium subscription flow backed by AWS S3 uploads.",
     stack: "React, Node.js, Express.js, MongoDB, Socket.io, AWS EC2",
-    image: "/projects/devbridge.png",
+    image: "/projects/connectra.png",
     gradient: "from-[#242044] to-[#0d0d14]",
-    link: "https://devbridges.shop/",
+    link: "https://connectra.shop/",
   },
   {
     number: "02",
-    tag: "Web · Blockchain",
-    title: "AABHAAR Jharkhand",
+    tag: "Web · GenAi",
+    title: "Vidlytics",
     description:
-      "A responsive tourism and governance platform built for Jharkhand's eco-tourism sector, with a blockchain-backed layer for tamper-proof record verification. Ships a reusable TypeScript/Tailwind component library that cut new-page build time for the team.",
-    stack: "React, TypeScript, Tailwind CSS, Blockchain",
-    image: "/projects/aabhar.png",
+      "A full-stack AI analytics platform that compares YouTube videos using transcript intelligence, semantic search, and LLM-powered reasoning. Features asynchronous processing, vector embeddings, real-time job tracking, and comprehensive comparison reports for content analysis and research workflows.",
+
+    stack:
+      "React, Node.js, Express.js, MongoDB, Redis, BullMQ, Qdrant, Gemini AI",
+    image: "/projects/vidlytics.png",
     gradient: "from-[#1a2e22] to-[#0d0d14]",
-    link: "https://aabhaar-c3xq.vercel.app/",
+    link: "https://vidlytics.sagargoel.shop/",
   },
+
   {
     number: "03",
-    tag: "AI · Chat",
-    title: "Intellix",
-    description:
-      "An AI-powered chat interface integrating the Gemini API for real-time conversational interaction, with a full MERN backend handling auth and chat history persistence. API calls are batched to keep the UI smooth under load.",
-    stack: "React, Node.js, Express.js, MongoDB, Gemini API",
-    image: "/projects/intellix.png",
-    gradient: "from-[#3a1f22] to-[#0d0d14]",
-    link: "https://intellixchats.netlify.app/",
-  },
-  {
-    number: "04",
-    tag: "Web",
-    title: "ScreenPass",
-    description:
-      "A full-stack movie ticket booking system with live showtimes, seat selection, genre filtering, and booking management. Built on the MERN stack with a Node/Express API handling shows, bookings, and user sessions.",
-    stack: "React, Node.js, Express.js, MongoDB",
-    image: "/projects/screenpass.png",
-    gradient: "from-[#2a1f3a] to-[#0d0d14]",
-    link: "https://screen-pass.vercel.app/",
-  },
-  {
-    number: "05",
-    tag: "Web · SIH",
-    title: "MDR Tracker",
-    description:
-      "A hospital surveillance dashboard built for Smart India Hackathon, tracking multidrug-resistant infection cases in real time across wards. Features an interactive floor plan, live occupancy stats, and a critical-alerts feed for infection control staff.",
-    stack: "React, Node.js, Express.js, MongoDB",
-    image: "/projects/mdrtracker.png",
-    gradient: "from-[#1f2a3a] to-[#0d0d14]",
-    link: "https://ps2-gseo.vercel.app/tracking",
-  },
-  {
-    number: "06",
-    tag: "AI · Docs",
-    title: "ClauseLogic",
-    description:
-      "A document intelligence tool that lets users upload DOCX or PDF contracts and query them using the Gemini API to instantly extract approvals, monetary amounts, and clause-level justifications for faster compliance review.",
-    stack: "React, Node.js, Express.js, MongoDB, Gemini API",
-    image: "/projects/clauselogic.png",
-    gradient: "from-[#1f1f1f] to-[#0d0d14]",
-    link: "https://docu-scan-ai-ip1a.vercel.app/",
-  },
-  {
-    number: "07",
     tag: "Frontend",
     title: "JTGeats",
     description:
@@ -98,7 +57,7 @@ const projects = [
     stack: "HTML, CSS, JavaScript",
     image: "/projects/jtgeats.png",
     gradient: "from-[#1a2e22] to-[#0d0d14]",
-    link: "https://pratham2313014-akgec-ac-in.vercel.app/",
+    link: "https://sagargoel163.netlify.app/",
   },
 ];
 
